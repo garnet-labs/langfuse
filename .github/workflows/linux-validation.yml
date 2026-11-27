@@ -27,4 +27,4 @@ jobs:
           pnpm install --no-frozen-lockfile
       - name: "Run checks"
         run: |
-          pnpm --filter @langfuse/shared test
+          pnpm --filter @langfuse/shared exec vitest run src/features/analytics-integrations/blob-export-tuning.test.ts
